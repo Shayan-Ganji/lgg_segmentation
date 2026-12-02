@@ -85,4 +85,13 @@ turn10_*
 request10_*
 Get your manuscript ready for journ.txt
 
+# Previous journal submission folders & journal-specific files (kept locally, excluded from GitHub)
+CMIG_Submission_Ready/
+paper_cmig_submission/
+paper_bspc_submission/
+previous_paper/
+codes/scripts/verify_final_cmig.py
+About the journal.txt
+guide for authors.txt
+
 
